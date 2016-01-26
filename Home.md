@@ -11,7 +11,7 @@ An exploration of intraplate seismicity in the northeast USA.
 ####Magnitude Conversions:
 
 Magnitude conversions where requred on data from ANSS_2013.  This was the methodology used.
- ![Table 3.3-1](https://github.com/don4of4/intraplate-seismicity/master/docs/table3.3_1.png)
+ ![Table 3.3-1](https://github.com/don4of4/blob/intraplate-seismicity/master/docs/table3.3_1.png)
 
 *Where the "dashed line" is the function:* `f(lat) = -0.45*lon + 3`
  
